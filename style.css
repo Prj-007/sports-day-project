@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff10;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    margin-bottom: 10px;
+    color: #ffd700;
+}
+
+header p {
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.scoreboard, .events {
+    margin: 25px 0;
+    padding: 20px;
+    background: #ffffff12;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.scores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.score-card {
+    padding: 20px;
+    border-radius: 10px;
+    background: #ffffff15;
+}
+
+.score-card h3 {
+    margin-bottom: 10px;
+}
+
+.score-card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logs {
+    text-align: left;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.logs p {
+    padding: 10px;
+    margin: 8px 0;
+    background: #ffffff10;
+    border-left: 4px solid #ffd700;
+    border-radius: 5px;
+    line-height: 1.5;
+}
+
+button {
+    background: #ffd700;
+    color: #141e30;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffcc00;
+    transform: scale(1.05);
+}
+
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+    transform: none;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
